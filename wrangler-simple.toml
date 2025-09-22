@@ -1,0 +1,13 @@
+name = "cf-ai-assistant"
+main = "src/index-simple.js"
+compatibility_date = "2024-01-01"
+account_id = "edf79c48f7143f7462a515f48b499b8c"
+
+# AI binding for Workers AI
+[ai]
+binding = "AI"
+
+# Environment variables
+[vars]
+AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+CORS_ORIGIN = "*"
